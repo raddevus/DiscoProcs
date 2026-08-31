@@ -1,5 +1,8 @@
 ## Important NOTE
 To build and run this project you'll need my other repo (.NET assembly / .DLL) located at: [https://github.com/raddevus/NlSysInfo](https://github.com/raddevus/NlSysInfo)
+### libwebkitgtk2
+You need the gtk library : lib64webkit2gtk4.1.x86_64  GTK+ port of WebKit web browser engine for old libraries
+
 ## 
 ## C# .NET Core (net8.x)
 This project is written in C# & is built & runs on .net core 8.x
